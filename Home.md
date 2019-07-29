@@ -2,19 +2,19 @@
 This is a very rough roadmap, but these will be the likely milestones for each release in the near future. Items will be added or changed as development progresses.
 
 ## v0.1
-+ front page
-+ header
-+ footer
-+ dashboard
-+ login
-+ registration
-+ easy to install
-+ can create posts
-+ can display posts on front page
++ ✓ front page
++ ✓ header
++ ✓ footer
++ ✓ dashboard
++ ✓ login
++ ✓ registration
++ ✓ easy to install
++ ✓ can create posts
++ ✓ can display posts on front page
 
 ## v0.2
-+ Admin can do basic site configuration
-+ Users can modify their profiles and change passwords
++ ✓ Admin can do basic site configuration
++ ✓ Users can modify their profiles and change passwords
 + Posts can be edited or deleted.
 + Pages can be created, edited, and deleted.
 + Messages can be created and sent to users on the same instance
