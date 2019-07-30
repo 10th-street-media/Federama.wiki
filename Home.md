@@ -16,7 +16,7 @@ This is a very rough roadmap, but these will be the likely milestones for each r
 + ✓ Admin can do basic site configuration
 + ✓ Users can modify their profiles and change passwords
 + ✓ Posts can be edited or deleted.
-+ Pages can be created, edited, and deleted.
++ ✓ Pages can be created, edited, and deleted.
 + Messages can be created and sent to users on the same instance
 + Nodeinfo
 + RSS and Atom feeds for site and for users.
