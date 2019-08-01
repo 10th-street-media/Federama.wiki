@@ -18,7 +18,7 @@ This is a very rough roadmap, but these will be the likely milestones for each r
 + ✓ Posts can be edited or deleted.
 + ✓ Pages can be created, edited, and deleted.
 + Messages can be created and sent to users on the same instance
-+ Nodeinfo
++ ✓ Nodeinfo
 + ✓ RSS and Atom feeds for site and for users.
 + Federama logo in appropriate spots.
 + the-user.php, the-post.php, the-page.php, the-message.php, the-statistics.php
