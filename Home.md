@@ -21,7 +21,7 @@ This is a very rough roadmap, but these will be the likely milestones for each r
 + ✓ Nodeinfo
 + ✓ RSS and Atom feeds for site and for users.
 + Federama logo in appropriate spots.
-+ the-user.php, the-post.php, the-page.php, the-message.php, the-statistics.php
++ ✓ the-user.php, the-post.php, the-page.php, the-message.php, the-statistics.php
 
 ## v0.3
 + Users can have avatars
