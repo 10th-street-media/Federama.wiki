@@ -30,6 +30,8 @@ This is a very rough roadmap, but these will be the likely milestones for each r
 + User messages to and from other Federama instances
 + Testing instances at federama.social and amore.social
 + Pretty URLs with Apache and nginx
++ Users can like, dislike, or flag messages on the same instance
++ Admins and mods can delete messages on the same instance
 
 ## v0.4
 + Content warnings for messages, posts, pages, audio, video, and images
@@ -37,6 +39,8 @@ This is a very rough roadmap, but these will be the likely milestones for each r
 + Theme engine/template engine
 + Users can contact people in other ActivityPub instances (Mastodon, Pleroma, Misskey, Pixelfed, PeerTube, etc)
 + Users can follow other users on other Federama instances
++ Users can comment on posts, pages, and messages on the same instance.
++ Implement OpenID or some other authentication mechanism
 
 ## v0.5
 + Admins can whitelist and blacklist other ActivityPub instances
