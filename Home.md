@@ -25,9 +25,10 @@ This is a very rough roadmap, but these will be the likely milestones for each r
 
 ## v0.3
 + Users can have avatars
++ Users can follow other users on the same instance
 + Images can be used in posts, pages, and messages
 + User messages to and from other Federama instances
-+ testing instances at federama.social and amore.social
++ Testing instances at federama.social and amore.social
 + Pretty URLs with Apache and nginx
 
 ## v0.4
@@ -35,6 +36,7 @@ This is a very rough roadmap, but these will be the likely milestones for each r
 + Single image, single audio, and single video post types
 + Theme engine/template engine
 + Users can contact people in other ActivityPub instances (Mastodon, Pleroma, Misskey, Pixelfed, PeerTube, etc)
++ Users can follow other users on other Federama instances
 
 ## v0.5
 + Admins can whitelist and blacklist other ActivityPub instances
