@@ -24,6 +24,7 @@ This is a very rough roadmap, but these will be the likely milestones for each r
 + ✓ the-user.php, the-post.php, the-page.php, the-message.php, the-statistics.php
 
 ## v0.3
++ **Target date: late October 2019**
 + Users can have avatars
 + Users can follow other users on the same instance
 + Images can be used in posts, pages, and messages
@@ -34,6 +35,7 @@ This is a very rough roadmap, but these will be the likely milestones for each r
 + Admins and mods can delete messages on the same instance
 
 ## v0.4
++ **Target date: late December 2019**
 + Content warnings for messages, posts, pages, audio, video, and images
 + Single image, single audio, and single video post types
 + Theme engine/template engine
@@ -68,8 +70,11 @@ This is a very rough roadmap, but these will be the likely milestones for each r
 
 ## v1.0
 + Collect bugs and triage based on severity.
-+ RefactoringWelcome to the Federama wiki!
++ Refactoring
 
 ## v1.1
 + Publish roadmap to Federama 2.0.
 
+## Undefined version
++ Implement [WAI-ARIA](https://www.w3.org/TR/wai-aria/) standard.
++ Implement [PSR-2 coding style](https://www.php-fig.org/psr/psr-2/).
