@@ -33,6 +33,8 @@ This is a very rough roadmap, but these will be the likely milestones for each r
 + Pretty URLs with Apache and nginx
 + Users can like, dislike, or flag messages on the same instance
 + Admins and mods can delete messages on the same instance
++ Implement `manifest.json`
++ Add icons for desktop, iOS, and Android devices
 
 ## v0.4
 + **Target date: late December 2019**
