@@ -25,9 +25,9 @@ This is a very rough roadmap, but these will be the likely milestones for each r
 
 ## v0.3
 + **Target date: late October 2019**
-+ Users can have avatars
++ ✓ Users can have avatars
 + Users can follow other users on the same instance
-+ Images can be used in posts, pages, and messages
++ ✓ Images can be used in posts, pages, and messages
 + User messages to and from other Federama instances
 + Testing instances at federama.social and amore.social
 + Pretty URLs with Apache and nginx
