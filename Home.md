@@ -52,7 +52,8 @@ This is a very rough roadmap, but these will be the likely milestones for each r
 + Users can block or mute other users
 
 ## v0.6
-+ Nice editor for pages, posts, and audio, image, and video posts. (Should this include messages?)
++ ✓ Nice editor for pages, posts, and audio, image, and video posts.
+  + Added Summernote for pages and posts in v0.3, but am leaving it off of messages because they can't use fancy formatting stuff.
 + Templates for admins to create About us, Contact, and Privacy Policy pages
 
 ## v0.7
